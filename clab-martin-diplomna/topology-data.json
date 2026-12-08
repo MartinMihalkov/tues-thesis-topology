@@ -1,0 +1,317 @@
+{
+  "name": "martin-diplomna",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "martin-diplomna-network",
+        "bridge": "br-ca0575a1c5b8",
+        "ipv4-subnet": "172.20.30.0/24",
+        "ipv4-gw": "172.20.30.1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE7tDGJ/kVqgstskpCVos1V7hM865kk+usZuqkz3126d"],
+  "nodes": {
+    "cr-burgas": {
+      "index": "0",
+      "shortname": "cr-burgas",
+      "longname": "clab-martin-diplomna-cr-burgas",
+      "fqdn": "cr-burgas.martin-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-burgas",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "martin-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.30.30",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "dev",
+        "clab-git-hash": "49ff5b8",
+        "clab-mgmt-net-bridge": "br-ca0575a1c5b8",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-burgas",
+        "clab-node-longname": "clab-martin-diplomna-cr-burgas",
+        "clab-node-name": "cr-burgas",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/martin-diplomna/martin-diplomna.clab.yml",
+        "containerlab": "martin-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "cr-pleven": {
+      "index": "1",
+      "shortname": "cr-pleven",
+      "longname": "clab-martin-diplomna-cr-pleven",
+      "fqdn": "cr-pleven.martin-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-pleven",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "martin-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.30.50",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "dev",
+        "clab-git-hash": "49ff5b8",
+        "clab-mgmt-net-bridge": "br-ca0575a1c5b8",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-pleven",
+        "clab-node-longname": "clab-martin-diplomna-cr-pleven",
+        "clab-node-name": "cr-pleven",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/martin-diplomna/martin-diplomna.clab.yml",
+        "containerlab": "martin-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "cr-plovdiv": {
+      "index": "2",
+      "shortname": "cr-plovdiv",
+      "longname": "clab-martin-diplomna-cr-plovdiv",
+      "fqdn": "cr-plovdiv.martin-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-plovdiv",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "martin-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.30.20",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "dev",
+        "clab-git-hash": "49ff5b8",
+        "clab-mgmt-net-bridge": "br-ca0575a1c5b8",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-plovdiv",
+        "clab-node-longname": "clab-martin-diplomna-cr-plovdiv",
+        "clab-node-name": "cr-plovdiv",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/martin-diplomna/martin-diplomna.clab.yml",
+        "containerlab": "martin-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "cr-sofia": {
+      "index": "3",
+      "shortname": "cr-sofia",
+      "longname": "clab-martin-diplomna-cr-sofia",
+      "fqdn": "cr-sofia.martin-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-sofia",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "martin-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.30.10",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "dev",
+        "clab-git-hash": "49ff5b8",
+        "clab-mgmt-net-bridge": "br-ca0575a1c5b8",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-sofia",
+        "clab-node-longname": "clab-martin-diplomna-cr-sofia",
+        "clab-node-name": "cr-sofia",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/martin-diplomna/martin-diplomna.clab.yml",
+        "containerlab": "martin-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "cr-varna": {
+      "index": "4",
+      "shortname": "cr-varna",
+      "longname": "clab-martin-diplomna-cr-varna",
+      "fqdn": "cr-varna.martin-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-varna",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "martin-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.30.40",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "dev",
+        "clab-git-hash": "49ff5b8",
+        "clab-mgmt-net-bridge": "br-ca0575a1c5b8",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/martin-diplomna/clab-martin-diplomna/cr-varna",
+        "clab-node-longname": "clab-martin-diplomna-cr-varna",
+        "clab-node-name": "cr-varna",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/martin-diplomna/martin-diplomna.clab.yml",
+        "containerlab": "martin-diplomna"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-sofia",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f5:dc:e8",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-plovdiv",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:23:25:b3",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-plovdiv",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:a9:a4:b2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-burgas",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:43:b6:34",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-burgas",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:d8:ce:68",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-varna",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:5c:fb:d6",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-varna",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c5:69:a3",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-sofia",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9b:94:10",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-pleven",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:83:70:dd",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-sofia",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:88:ee:da",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-pleven",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:6a:f7:09",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-plovdiv",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:49:3c:f1",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-pleven",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:12:ae:15",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-burgas",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:65:6f:47",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "cr-pleven",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:f4:a2:c9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "cr-varna",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:d9:14:b5",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

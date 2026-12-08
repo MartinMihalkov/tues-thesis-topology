@@ -1,0 +1,26 @@
+---
+cr-burgas:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.30.30
+cr-pleven:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.30.50
+cr-plovdiv:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.30.20
+cr-sofia:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.30.10
+cr-varna:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.30.40

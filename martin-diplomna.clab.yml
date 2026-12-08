@@ -1,32 +1,44 @@
 name: martin-diplomna
+
+mgmt:
+  network: martin-diplomna-network
+  ipv4-subnet: 172.20.30.0/24
+
+
 topology:
   nodes:
     cr-sofia:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.30.10
     cr-plovdiv:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.30.20
+    cr-burgas:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.30.30
     cr-varna:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
-    cr_burgas:
-      kind: cisco_iol
-      type: iol
-      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.30.40
     cr-pleven:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.30.50
+
   links:
-    - endpoints: [ "cr-sofia:e1", "cr-plovdiv:e1" ]
-    - endpoints: [ "cr-plovdiv:e2", "cr_burgas:e2" ]
-    - endpoints: [ "cr_burgas:e1", "cr-varna:e1" ]
-    - endpoints: [ "cr-varna:e2", "cr-sofia:e2" ]
-    - endpoints: [ "cr-sofia:e3", "cr-pleven:e1" ]
-    - endpoints: [ "cr-plovdiv:e3", "cr-pleven:e2" ]
-    - endpoints: [ "cr_burgas:e3", "cr-pleven:e3" ]
-    - endpoints: [ "cr-varna:e3", "cr-pleven:e4" ]
+    - endpoints: [ "cr-sofia:e0/1", "cr-plovdiv:e0/1" ]
+    - endpoints: [ "cr-plovdiv:e0/2", "cr-burgas:e0/2" ]
+    - endpoints: [ "cr-burgas:e0/1", "cr-varna:e0/1" ]
+    - endpoints: [ "cr-varna:e0/2", "cr-sofia:e0/2" ]
+    - endpoints: [ "cr-pleven:e0/1", "cr-sofia:e0/3" ]
+    - endpoints: [ "cr-pleven:e0/2", "cr-plovdiv:e0/3" ]
+    - endpoints: [ "cr-pleven:e0/3", "cr-burgas:e0/3" ]
+    - endpoints: [ "cr-pleven:e1/0", "cr-varna:e0/3" ]
