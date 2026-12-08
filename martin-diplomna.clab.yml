@@ -1,0 +1,32 @@
+name: martin-diplomna
+topology:
+  nodes:
+    cr-sofia:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+    cr-plovdiv:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+    cr-varna:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+    cr_burgas:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+    cr-pleven:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+  links:
+    - endpoints: [ "cr-sofia:e1", "cr-plovdiv:e1" ]
+    - endpoints: [ "cr-plovdiv:e2", "cr_burgas:e2" ]
+    - endpoints: [ "cr_burgas:e1", "cr-varna:e1" ]
+    - endpoints: [ "cr-varna:e2", "cr-sofia:e2" ]
+    - endpoints: [ "cr-sofia:e3", "cr-pleven:e1" ]
+    - endpoints: [ "cr-plovdiv:e3", "cr-pleven:e2" ]
+    - endpoints: [ "cr_burgas:e3", "cr-pleven:e3" ]
+    - endpoints: [ "cr-varna:e3", "cr-pleven:e4" ]

@@ -1,0 +1,67 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "cr-sofia",
+      "position": {
+        "x": 140,
+        "y": 420
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e{n}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "cr-plovdiv",
+      "position": {
+        "x": 360,
+        "y": 420
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e{n}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "cr_burgas",
+      "position": {
+        "x": 360,
+        "y": 280
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e{n}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "cr-varna",
+      "position": {
+        "x": 140,
+        "y": 280
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e{n}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "cr-pleven",
+      "position": {
+        "x": 260,
+        "y": 340
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e{n}",
+      "iconCornerRadius": 0
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
