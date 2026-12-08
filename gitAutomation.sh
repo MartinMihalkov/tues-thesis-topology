@@ -10,6 +10,7 @@ if [[ -n $(git status --porcelain) ]]; then
     git checkout dev
     git add -A
     git commit -m "Auto-commit: $(date '+%Y-%m-%d %H:%M:%S')"
+        git -c user.name="Lab Auto-Bot" -c user.email="martinmihalkov4@gmail.com" commit -m "Auto-commit: $(date '+%Y-%m-%d %H:%M:%S')"
     git push origin dev
 else
     echo "$(date): No changes detected. Skipping."
