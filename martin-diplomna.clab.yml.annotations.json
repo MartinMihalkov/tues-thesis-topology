@@ -61,32 +61,48 @@
       "iconCornerRadius": 0
     },
     {
-      "id": "a-ce-to-3257",
+      "id": "a-cr-1",
       "position": {
-        "x": -60,
-        "y": 340
-      }
-    },
-    {
-      "id": "a-cr-3",
-      "position": {
-        "x": -240,
-        "y": 340
-      }
+        "x": -260,
+        "y": 200
+      },
+      "icon": "pe",
+      "iconColor": "#07a209",
+      "interfacePattern": "ge-0/0/{n:0}",
+      "iconCornerRadius": 0
     },
     {
       "id": "a-cr-2",
       "position": {
-        "x": -400,
+        "x": -440,
         "y": 340
-      }
+      },
+      "icon": "pe",
+      "iconColor": "#07a209",
+      "interfacePattern": "ge-0/0/{n:0}",
+      "iconCornerRadius": 0
     },
     {
-      "id": "a-cr-1",
+      "id": "a-cr-3",
       "position": {
-        "x": -220,
-        "y": 160
-      }
+        "x": -260,
+        "y": 340
+      },
+      "icon": "pe",
+      "iconColor": "#07a209",
+      "interfacePattern": "ge-0/0/{n:0}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "a-ce-to-3257",
+      "position": {
+        "x": -60.000000000000014,
+        "y": 340
+      },
+      "icon": "pe",
+      "iconColor": "#07a209",
+      "interfacePattern": "ge-0/0/{n:0}",
+      "iconCornerRadius": 0
     }
   ],
   "edgeAnnotations": [],
