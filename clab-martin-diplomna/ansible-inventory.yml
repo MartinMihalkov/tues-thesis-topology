@@ -12,12 +12,26 @@ all:
         ansible_password: admin
       hosts:
         clab-martin-diplomna-cr-burgas:
-          ansible_host: 172.20.30.30
+          ansible_host: 172.20.30.12
         clab-martin-diplomna-cr-pleven:
-          ansible_host: 172.20.30.50
+          ansible_host: 172.20.30.14
         clab-martin-diplomna-cr-plovdiv:
-          ansible_host: 172.20.30.20
+          ansible_host: 172.20.30.11
         clab-martin-diplomna-cr-sofia:
           ansible_host: 172.20.30.10
         clab-martin-diplomna-cr-varna:
-          ansible_host: 172.20.30.40
+          ansible_host: 172.20.30.13
+    juniper_vjunosrouter:
+      vars:
+        # ansible_connection: set ansible_connection variable if required
+        ansible_user: admin
+        ansible_password: admin@123
+      hosts:
+        clab-martin-diplomna-a-ce-to-3257:
+          ansible_host: 172.20.30.23
+        clab-martin-diplomna-a-cr-1:
+          ansible_host: 172.20.30.20
+        clab-martin-diplomna-a-cr-2:
+          ansible_host: 172.20.30.21
+        clab-martin-diplomna-a-cr-3:
+          ansible_host: 172.20.30.22

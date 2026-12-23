@@ -3,17 +3,17 @@ cr-burgas:
     username: admin
     password: admin
     platform: cisco_iol
-    hostname: 172.20.30.30
+    hostname: 172.20.30.12
 cr-pleven:
     username: admin
     password: admin
     platform: cisco_iol
-    hostname: 172.20.30.50
+    hostname: 172.20.30.14
 cr-plovdiv:
     username: admin
     password: admin
     platform: cisco_iol
-    hostname: 172.20.30.20
+    hostname: 172.20.30.11
 cr-sofia:
     username: admin
     password: admin
@@ -23,4 +23,24 @@ cr-varna:
     username: admin
     password: admin
     platform: cisco_iol
-    hostname: 172.20.30.40
+    hostname: 172.20.30.13
+a-ce-to-3257:
+    username: admin
+    password: admin@123
+    platform: juniper_vjunosrouter
+    hostname: 172.20.30.23
+a-cr-1:
+    username: admin
+    password: admin@123
+    platform: juniper_vjunosrouter
+    hostname: 172.20.30.20
+a-cr-2:
+    username: admin
+    password: admin@123
+    platform: juniper_vjunosrouter
+    hostname: 172.20.30.21
+a-cr-3:
+    username: admin
+    password: admin@123
+    platform: juniper_vjunosrouter
+    hostname: 172.20.30.22

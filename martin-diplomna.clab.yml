@@ -4,7 +4,6 @@ mgmt:
   network: martin-diplomna-network
   ipv4-subnet: 172.20.30.0/24
 
-
 topology:
   nodes:
     cr-sofia:
@@ -12,26 +11,47 @@ topology:
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
       mgmt-ipv4: 172.20.30.10
+      startup-config: ./configs/cr-sofia.cfg
     cr-plovdiv:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
-      mgmt-ipv4: 172.20.30.20
+      mgmt-ipv4: 172.20.30.11
+      startup-config: ./configs/cr-plovdiv.cfg
     cr-burgas:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
-      mgmt-ipv4: 172.20.30.30
+      mgmt-ipv4: 172.20.30.12
+      startup-config: ./configs/cr-burgas.cfg
     cr-varna:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
-      mgmt-ipv4: 172.20.30.40
+      mgmt-ipv4: 172.20.30.13
+      startup-config: ./configs/cr-varna.cfg
     cr-pleven:
       kind: cisco_iol
       type: iol
       image: vrnetlab/cisco_iol:17.18.02
-      mgmt-ipv4: 172.20.30.50
+      mgmt-ipv4: 172.20.30.14
+      startup-config: ./configs/cr-pleven.cfg
+    a-cr-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:26.2R1.7
+      mgmt-ipv4: 172.20.30.20
+    a-cr-2:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:26.2R1.7
+      mgmt-ipv4: 172.20.30.21
+    a-cr-3:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:26.2R1.7
+      mgmt-ipv4: 172.20.30.22
+    a-ce-to-3257:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:26.2R1.7
+      mgmt-ipv4: 172.20.30.23
 
   links:
     - endpoints: [ "cr-sofia:e0/1", "cr-plovdiv:e0/1" ]
@@ -42,3 +62,10 @@ topology:
     - endpoints: [ "cr-pleven:e0/2", "cr-plovdiv:e0/3" ]
     - endpoints: [ "cr-pleven:e0/3", "cr-burgas:e0/3" ]
     - endpoints: [ "cr-pleven:e1/0", "cr-varna:e0/3" ]
+
+    - endpoints: [ "a-cr-2:eth1", "a-cr-1:eth1" ]
+    - endpoints: [ "a-cr-2:eth3", "a-cr-3:eth3" ]
+    - endpoints: [ "a-cr-3:eth2", "a-cr-1:eth2" ]
+    - endpoints: [ "a-cr-3:eth1", "a-ce-to-3257:eth1" ]
+    - endpoints: [ "a-ce-to-3257:eth3", "a-cr-1:eth3" ]
+    - endpoints: [ "a-ce-to-3257:eth2", "cr-sofia:e1/0" ]
